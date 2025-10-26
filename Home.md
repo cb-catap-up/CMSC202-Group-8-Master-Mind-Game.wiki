@@ -13,4 +13,4 @@ Group Members:
 - Papaya, Wilross Angelico
 
 Progress Reports:
-Week 1: 
+Week 1: https://github.com/cb-catap-up/CMSC202-Group-8-Master-Mind-Game/wiki/Week-1-Progress-Report
