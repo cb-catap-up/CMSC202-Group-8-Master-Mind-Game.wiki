@@ -3,6 +3,7 @@ During these first weeks, our group began the initial development phase of the M
 
 Accomplished:
 - Cloned the repository and set up the local environment.
+- Add Description and Instructions for players new to the game
 - Developed the player registration feature, allowing players to create new accounts.
 - Ensured user input validation for empty usernames and passwords.
 - Coordinated with team on integrating the password encryption feature.
