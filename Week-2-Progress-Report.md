@@ -9,6 +9,8 @@ Add game functions (randomizer, compare secret code and user input, main game lo
 Add user input validation function;
 Add scoring function.
 
+Connect initial registration and user login to main function
+
 Challenges:
 
 Encountered an issue on pushing some changes on Github via the https clone.
