@@ -1,4 +1,4 @@
-Overview: This week, the group focused on creating the game functions which includes the input prompt, secret code randomizer, checkMatch function, the scoring system, as well as the UI that presents the input and output of the game.
+Overview: This week, the group focused on creating the game functions, which include the input prompt, secret code randomizer, and checkMatch function, as well as the scoring system and the UI that presents the input and output of the game.
 
 Accomplished:
 
