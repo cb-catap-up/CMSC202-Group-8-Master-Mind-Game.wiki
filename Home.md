@@ -17,3 +17,5 @@ Progress Reports:
 Week 1: https://github.com/cb-catap-up/CMSC202-Group-8-Master-Mind-Game/wiki/Week-1-Progress-Report
 
 Week 2: https://github.com/cb-catap-up/CMSC202-Group-8-Master-Mind-Game/wiki/Week-2-Progress-Report
+
+Week 3: https://github.com/cb-catap-up/CMSC202-Group-8-Master-Mind-Game/wiki/Week-3-Progress-Report
