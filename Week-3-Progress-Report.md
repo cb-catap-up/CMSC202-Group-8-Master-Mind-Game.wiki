@@ -1,19 +1,15 @@
-Overview: This week, the group focused on connecting all modules as well as bug fixing when playing the game.
+Overview:
+Week 3 was on integrating the game modules and addressing errors found during gameplay. The group worked on synchronizing the functions and implementing features needed for the final program flow.
 
 Accomplished:
-
-- connected all modules except ui
-
-- end screen is created
-
-- add global variable system
-
-- add leaderboard system
+- Connected all modules except the UI component.
+- Completed development of the end-screen display.
+- Added a global variable system for shared values across modules.
+- Implemented the leaderboard system.
 
 Challenges:
-
-Encountered some issues with recursion
+- Encountered recursion-related issues during integration of game logic.
 
 Next Steps:
-
-Integrate UI, and final testing
+- Fully integrate the UI module.
+- Conduct final testing across all features.
