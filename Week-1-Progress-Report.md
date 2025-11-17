@@ -9,10 +9,10 @@ Accomplished:
 - Created initial flowcharts and diagrams to guide development.
 
 Challenges:
--Experienced syncing issues between the local repository and GitHub.
--Some commits did not appear immediately due to pull/push conflicts.
--Adjusted to using pull requests, branching, and code reviews for collaboration.
+- Experienced syncing issues between the local repository and GitHub.
+- Some commits did not appear immediately due to pull/push conflicts.
+- Adjusted to using pull requests, branching, and code reviews for collaboration.
 
 Next Steps:
--Finalize password encryption implementation.
--Begin development of the login and user validation module.
+- Finalize password encryption implementation.
+- Begin development of the login and user validation module.
