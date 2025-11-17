@@ -1,24 +1,17 @@
-Overview: This week, the group focused on creating the game functions, which include the input prompt, secret code randomizer, and checkMatch function, as well as the scoring system and the UI that presents the input and output of the game.
+Overview:
+Week 2 centered on building the core game mechanics. This included generating the secret code, creating input validation, checking for matches, scoring logic, and starting the development of the game’s UI output structure.
 
 Accomplished:
-
-Add UI functions for the game proper;
-
-Add game functions (randomizer, compare secret code and user input, main game logic);
-
-Add user input validation function;
-Add scoring function.
-
-Connect initial registration and user login to main function
+- Added UI output functions for displaying guesses and feedback.
+- Developed the main game logic, including the randomizer, input checking, and match evaluation.
+- Created a user input validation module to ensure proper format and character usage.
+- Added the scoring function for attempt-based scoring.
+- Connected initial registration and login functions to the main flow of the program.
 
 Challenges:
-
-Encountered an issue on pushing some changes on Github via the https clone.
-
-Traceback error appeared when using special characters on code.
+- Encountered issues pushing updates to GitHub through the HTTPS clone.
+- Experienced traceback errors when special characters were entered during testing.
 
 Next Steps:
-
-Finalize the scoring system to be synced with the end screen and leaderboard 
-
-Integrate the game functions with the previous functions.
+- Sync the scoring system with the end screen and leaderboard.
+- Continue integrating the game modules with the previously created user system.
